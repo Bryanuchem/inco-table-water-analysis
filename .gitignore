@@ -1,0 +1,13 @@
+# Keep private original workbooks and Power BI project files out of the public repo
+*.xlsx
+*.xls
+*.xlsm
+*.pbix
+*.pbip
+*.pbit
+*.Report/
+*.SemanticModel/
+.pbi/
+__pycache__/
+.DS_Store
+Thumbs.db
